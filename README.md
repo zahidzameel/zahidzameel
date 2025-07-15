@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @zahidzameel
 - 👀 I’m interested in Software Development 
 - 🌱 I’m currently learning Backend Engineering with Crio.do
-- 💞️ I’m looking to collaborate on ...
+- I’m looking to collaborate on ...
 - 📫 How to reach me zameelzahid0@gmail.com
 
 <!---
