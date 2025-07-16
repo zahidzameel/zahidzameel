@@ -1,8 +1,8 @@
-- 👋 Hi, I’m @zahidzameel
-- 👀 I’m interested in Software Development 
-- 🌱 I’m currently learning Backend Engineering with Crio.do
-- I’m looking to collaborate on ...
-- 📫 How to reach me zameelzahid0@gmail.com
+- 👋 Hi, I’m zahid zameel
+- 👀 I’m interested in Software Development
+- 🎓 I'm NITC graduate
+- 🌱 I’m currently upskilling in Backend Development with Crio.do
+- 📫 reach me at zahidzameel14@gmail.com
 
 <!---
 zahidzameel/zahidzameel is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
